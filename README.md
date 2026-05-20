@@ -4,7 +4,12 @@ A machine learning project focused on detecting phishing URLs using supervised l
 
 This project was developed for the course *Artificial Intelligence for Cybersecurity* and explores how machine learning models can identify malicious URLs based on structural and behavioral indicators commonly associated with phishing attacks.
 
+N.B. Il READ.ME del progetto è in inglese per standardizzazione.
+
 ---
+
+<img width="1526" height="641" alt="image" src="https://github.com/user-attachments/assets/fed1ab74-3556-4053-ad6a-b804667ea813" />
+
 
 # Project Overview
 
